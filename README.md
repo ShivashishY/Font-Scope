@@ -11,7 +11,7 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Motion](https://img.shields.io/badge/Motion-Animations-FF1493?style=flat-square)](https://motion.dev/)
 
-[Live Demo](https://fontscope.vercel.app) · [Report Bug](https://github.com/ShivashishY/fontscope/issues) · [Request Feature](https://github.com/ShivashishY/fontscope/issues)
+[Live Demo](https://fontscope.vercel.app/) · [Report Bug](https://github.com/ShivashishY/Font-Scope/issues) · [Request Feature](https://github.com/ShivashishY/Font-Scope/issues)
 
 </div>
 
@@ -172,7 +172,5 @@ This tool is intended for **educational and development purposes only**. Users m
 <div align="center">
 
 **Made with ❤️ for the design community**
-
-[⬆ Back to Top](#fontscope)
 
 </div>
